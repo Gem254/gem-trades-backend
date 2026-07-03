@@ -16,7 +16,7 @@ app.get("/", (req, res) => {
 // ========================
 app.get("/login", (req, res) => {
     const appId = "33IYqVohrPQRZNRNkAy5Z";
-    const redirectUri = "https://gem-trades.onrender.com/auth/callback";
+    const redirectUri = "https://gem-trades-backend.onrender.com/auth/callback";
 
     const authUrl =
         `https://oauth.deriv.com/oauth2/authorize?response_type=code&client_id=${appId}&redirect_uri=${encodeURIComponent(redirectUri)}`;
